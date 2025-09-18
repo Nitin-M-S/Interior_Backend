@@ -50,9 +50,9 @@ const corsOptions = {
 		'http://127.0.0.1:5173',
 		'http://localhost:5174',
 		'http://localhost:5175',
-		'https://interior-frontend-two.vercel.app',
-		'https://interior-admin-three.vercel.app',
-		'https://interior-vendor-dashboard-bcht.vercel.app'
+		'https://interior-admin-dashboard.vercel.app',
+		'https://interior-vendor-dashboard-sigma.vercel.app',
+		'https://interior-user-frontend.vercel.app'
 	],
 	credentials: true,
 	optionsSuccessStatus: 200,
